@@ -45,7 +45,7 @@ const tips: Record<string, { trigger: RegExp; response: string }[]> = {
     {
       trigger: /quero sim|por favor|sim|ok/i,
       response:
-        "Para informações mais precisas e detalhes técnicos, o ideal é solicitar um orçamento. Um de nossos consultores irá te atender e passar todos os detalhes assim que estiver disponível. Para isso, basta clicar no botão 'Solicitar Orçamento' aqui na página, preencher seus dados e entraremos em contato em breve. Te prometo que não vai demorar, rs!",
+        "Para informações mais precisas e detalhes técnicos, o ideal é solicitar um orçamento. Um de nossos consultores irá te atender e passar todos os detalhes assim que estiver disponível. Para isso, basta clicar no botão 'Solicitar Orçamento' aqui na página, preencher seus dados e entraremos em contato em breve!",
     },
 
     {
