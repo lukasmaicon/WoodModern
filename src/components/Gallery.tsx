@@ -15,7 +15,7 @@ const projects = [
     category: "cozinha",
     title: "Cozinha Contemporânea",
     subtitle: "Estilo Americano",
-    img: "/public/img/cozinha.webp",
+    img: `${import.meta.env.BASE_URL}img/cozinha.webp`,
   },
 
   {
@@ -23,7 +23,7 @@ const projects = [
     category: "quarto",
     title: "Suíte Master",
     subtitle: "Closet Integrado",
-    img: "/public/img/quarto.webp",
+    img: `${import.meta.env.BASE_URL}img/quarto.webp`,
   },
 
   {
@@ -31,7 +31,7 @@ const projects = [
     category: "banheiro",
     title: "Banheiro Spa",
     subtitle: "Mármore Thassos",
-    img: "/public/img/banheiro-spa.webp",
+    img: `${import.meta.env.BASE_URL}img/banheiro-spa.webp`,
   },
 
   {
@@ -39,7 +39,7 @@ const projects = [
     category: "sala",
     title: "Living Integrado",
     subtitle: "Estante Suspensa sob Medida",
-    img: "/public/img/estante.webp",
+    img: `${import.meta.env.BASE_URL}img/estante.webp`,
   },
 
   {
@@ -47,7 +47,7 @@ const projects = [
     category: "cozinha",
     title: "Cozinha Industrial",
     subtitle: "Painel Slatted",
-    img: "/public/img/cozinha-industrial.webp",
+    img: `${import.meta.env.BASE_URL}img/cozinha-industrial.webp`,
   },
 
   {
@@ -55,7 +55,7 @@ const projects = [
     category: "quarto",
     title: "Quarto Infantil",
     subtitle: "Lúdico e Funcional",
-    img: "/public/img/quarto-infantil.webp",
+    img: `${import.meta.env.BASE_URL}img/quarto-infantil.webp`,
   },
 
   {
@@ -63,7 +63,7 @@ const projects = [
     category: "banheiro",
     title: "Lavabo de Luxo",
     subtitle: "Restroom",
-    img: "/public/img/banheiro.webp",
+    img: `${import.meta.env.BASE_URL}img/banheiro.webp`,
   },
 
   {
@@ -71,7 +71,7 @@ const projects = [
     category: "sala",
     title: "Home Office",
     subtitle: "Productividade com Estilo",
-    img: "/public/img/homeoffice.webp",
+    img: `${import.meta.env.BASE_URL}img/homeoffice.webp`,
   },
 
   {
@@ -79,7 +79,7 @@ const projects = [
     category: "cozinha",
     title: "Cozinha Clássica",
     subtitle: "Requintado",
-    img: "/public/img/cozinha-classica.webp",
+    img: `${import.meta.env.BASE_URL}img/cozinha-classica.webp`,
   },
 
   {
@@ -87,7 +87,7 @@ const projects = [
     category: "quarto",
     title: "Dormitório",
     subtitle: "Camarim",
-    img: "/public/img/quarto-camarim.webp",
+    img: `${import.meta.env.BASE_URL}img/quarto-camarim.webp`,
   },
 
   {
@@ -95,7 +95,7 @@ const projects = [
     category: "banheiro",
     title: "Lavavo",
     subtitle: "luxo",
-    img: "/public/img/banheiro-hidro.webp",
+    img: `${import.meta.env.BASE_URL}img/banheiro-hidro.webp`,
   },
 
   {
@@ -103,7 +103,7 @@ const projects = [
     category: "sala",
     title: "Room",
     subtitle: "Amplo design",
-    img: "/public/img/room.webp",
+    img: `${import.meta.env.BASE_URL}img/room.webp`,
   },
 ];
 
